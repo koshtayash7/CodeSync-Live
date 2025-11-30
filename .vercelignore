@@ -1,0 +1,14 @@
+.git
+.gitignore
+node_modules
+npm-debug.log
+yarn-error.log
+.env
+.env.local
+.env.*.local
+coverage
+.next/cache
+__tests__
+docs
+.babelrc
+.eslintrc.*
